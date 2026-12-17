@@ -1,0 +1,3 @@
+sk-b7Cq9Lm4R2v5X8p6S0w3
+DATABASE_URL=postgresql://app:S3curePass9@8.8.8.8:5432/main
+HTTP_PROXY=http://user:fixture%40pass@proxy.example.net:1080
